@@ -20,7 +20,7 @@
 
 I build **production web and mobile apps** end to end, from the first Figma frame to the App Store release.
 
-- 🧭 **Led the frontend** of a travel booking app for 14 months: **8 product lines**, **15,000+ downloads** on iOS & Android
+- 🧭 **Led the frontend** of a travel booking app for 14 months: **146 screens**, **8 product lines**, **15,000+ downloads** on iOS & Android
 - ⚡ Real-time specialist: **WebRTC, WebSockets, SIP** in-app calling and live chat
 - 🌐 Multilingual by default: **Arabic / French / English** with full **RTL** layouts
 - 🤖 Building with AI: **LLM integration, RAG, fine-tuning, multi-agent systems**
@@ -43,7 +43,7 @@ const akram = {
 
 | Role | Company | Highlights |
 |---|---|---|
-| **Frontend Lead Developer** <br/> 10/2025 – 11/2026 | Fennec Booking · Algeria | flights, hotels, packages, transfers, e-visas, eSIMs, recharge & wallet · WebRTC / SIP / Yeastar PBX support calls · Zustand + TanStack Query state · component library & code standards |
+| **Frontend Lead Developer** <br/> 10/2025 – 11/2026 | Fennec Booking · Algeria | 146 screens · flights, hotels, packages, transfers, e-visas, eSIMs, recharge & wallet · WebRTC / SIP / Yeastar PBX support calls · Zustand + TanStack Query state · component library & code standards |
 | **Freelance Full-Stack Engineer** <br/> 2022 – Present | Self-employed · Remote | **Bouraq** (41-screen multi-agency booking app with online deposits) · **DevFest Médéa** platform (1,000+ bookings) · n8n, Gmail & Telegram automations |
 
 ---
