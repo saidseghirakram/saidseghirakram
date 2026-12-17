@@ -43,7 +43,7 @@ const akram = {
 
 | Role | Company | Highlights |
 |---|---|---|
-| **Frontend Lead Developer** <br/> 10/2025 – 11/2026 | Fennec Booking · Algeria | 146 screens · flights, hotels, packages, transfers, e-visas, eSIMs, recharge & wallet · WebRTC / SIP / Yeastar PBX support calls · Zustand + TanStack Query state · component library & code standards |
+| **Frontend Lead Developer** <br/> 10/2025 – 11/2026 | Fennec Booking · Algeria | 146 screens · flights, hotels, packages, transfers, e-visas, eSIMs, recharge & wallet · WebRTC / SIP / Yeastar PBX support calls · component library & code standards |
 | **Freelance Full-Stack Engineer** <br/> 2022 – Present | Self-employed · Remote | **Bouraq** (41-screen multi-agency booking app with online deposits) · **DevFest Médéa** platform (1,000+ bookings) · n8n, Gmail & Telegram automations |
 
 ---
