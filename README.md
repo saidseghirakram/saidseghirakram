@@ -1,18 +1,179 @@
-# 💫 About Me:
-I'm a passionate Full-Stack Developer with a strong focus on frontend technologies like Nextjs ,React.js, TypeScript, and Tailwind CSS, and solid experience in Node.js and MongoDB on the backend. I love building clean, scalable, and user-friendly web and mobile applications.<br><br>🎓 Studying Systems Engineering & Web Technology at University Yahia Fares, Medea, Algeria<br><br>💼 Experienced in building SaaS platforms, e-commerce solutions, and admin dashboards<br><br>🌍 Creator-focused: Sharing coding tips and tutorials for Arabic-speaking developers on social media<br><br>📱 Also developing cross-platform mobile apps using React Native<br><br>🚀 Always exploring new tech <br><br>💬 I speak Arabic 🇩🇿, French 🇫🇷, and English 🇬🇧<br><br>🎯 Current goal: Become a top open-source contributor and create premium templates/tools for developer
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Akram+Said+Seghir+%F0%9F%91%8B;Full-Stack+Software+Engineer;React+%E2%80%A2+Next.js+%E2%80%A2+React+Native+%E2%80%A2+Node.js;I+ship+apps+used+by+15%2C000%2B+people" alt="Typing intro" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/akram4dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/akram-saidseghir/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akramsaidseghir26@gmail.com) 
+**Full-Stack Software Engineer · 4+ years · Web, Mobile & AI**
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=saidseghirakram&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=saidseghirakram&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=saidseghirakram&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+📍 Algiers, Algeria · 🌍 Open to relocation: 🇦🇪 UAE · 🇶🇦 Qatar · 🇸🇦 Saudi Arabia · 🇩🇪 Germany · 🇨🇦 Canada
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-akram--saidseghir.com-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akram-saidseghir.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akram-saidseghir)
+[![Email](https://img.shields.io/badge/Email-Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akramsaidseghir26@gmail.com)
+
+![Open to work](https://img.shields.io/badge/Status-Open_to_full--time_roles_%26_freelance-2EA043?style=flat-square)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=saidseghirakram&icon=2&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About me
+
+I build **production web and mobile apps** end to end, from the first Figma frame to the App Store release.
+
+- 🧭 **Led the frontend** of a travel booking app for 14 months: **146 screens**, **90+ API integrations**, **8 product lines**, **15,000+ downloads** on iOS & Android
+- ⚡ Real-time specialist: **WebRTC, WebSockets, SIP** in-app calling and live chat
+- 🌐 Multilingual by default: **Arabic / French / English** with full **RTL** layouts
+- 🤖 Building with AI: **LLM integration, RAG, fine-tuning, multi-agent systems**
+- 🎓 **Master's in Software Engineering, ranked 1st** in my promotion
+- 🧑‍🏫 Mentor, PR reviewer, founder of **TechVerse Club** and IT lead at **GDG Médéa**
+
+```ts
+const akram = {
+  role: "Full-Stack Software Engineer",
+  focus: ["React", "Next.js", "React Native", "Node.js", "TypeScript"],
+  strengths: ["Frontend architecture", "Real-time apps", "RTL / i18n", "LLM features"],
+  languages: ["Arabic", "French", "English"],
+  lookingFor: "A product team that ships to real users",
+};
+```
+
+---
+
+## 💼 Experience
+
+| Role | Company | Highlights |
+|---|---|---|
+| **Frontend Lead Developer** <br/> 10/2025 – 11/2026 | Fennec Booking · Algeria | 146 screens · 90+ REST endpoints · flights, hotels, packages, transfers, e-visas, eSIMs, recharge & wallet · WebRTC / SIP / Yeastar PBX support calls · Zustand + TanStack Query state · component library & code standards |
+| **Freelance Full-Stack Engineer** <br/> 2022 – Present | Self-employed · Remote | **Bouraq** (41-screen multi-agency booking app with online deposits) · **DevFest Médéa** platform (1,000+ bookings) · n8n, Gmail & Telegram automations |
+
+---
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 AI Psychological Support Platform
+Master's final project. Web + mobile platform with **11 LLM components**: RAG, fine-tuning, emotion detection, multi-agent clinical reports and appointment scheduling.
+
+`React` `React Native` `Node.js` `Python` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏆 ATHAR · Tourism & Volunteering
+**2nd place, OXYjeunes National Hackathon 2025.** Booking platform with an AI travel assistant, built in **50 hours** with a team of 5.
+
+`React` `TypeScript` `Tailwind CSS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 AdminX · E-commerce Dashboard
+18-screen admin panel: analytics, orders, products, users, integrations and settings.
+
+`React` `TypeScript` `Vite` `shadcn/ui` `Tailwind`
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 Road Companion · Driver App
+Cross-platform app for roadside services (parking, hotels, mechanics, towing) with a live map and real-time listings.
+
+`React Native` `Expo` `Node.js` `MongoDB`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📖 El-Quran Web App
+Responsive app with Quran translations in multiple languages and synchronized audio recitations.
+
+`React` `TypeScript` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [Developer Portfolio](https://github.com/saidseghirakram/akram_said_seghir)
+Animated, fast portfolio built with Next.js, Tailwind and Framer Motion. Live at [akram-saidseghir.com](https://akram-saidseghir.com).
+
+`Next.js` `TypeScript` `Framer Motion`
+
+</td>
+</tr>
+</table>
+
+> 🔒 Most of my client and company work (Fennec Booking, Bouraq, marketplaces, dashboards) lives in private repositories. Happy to walk through the code in an interview.
+
+---
+
+## 🛠️ Tech stack
+
+**Languages**
+<p>
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,python&theme=dark" />
+</p>
+
+**Frontend & Mobile**
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,figma&theme=dark" />
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="48" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" height="48" />
+</p>
+
+**Backend & Data**
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,firebase&theme=dark" />
+</p>
+
+**Real-time, AI & Tools**
+<p>
+<img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
+<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/LLM_%26_RAG-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/i18n_%2F_RTL-2F81F7?style=for-the-badge&logo=i18next&logoColor=white" />
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,postman&theme=dark" />
+</p>
+
+---
+
+## 📊 GitHub activity
+
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=saidseghirakram&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saidseghirakram&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=saidseghirakram&theme=github-dark-blue&hide_border=true" />
+</div>
+
+---
+
+## 🏅 Highlights
+
+- 🥇 **Major of Promotion**, Master's in Systems Engineering & Web Technologies (2025)
+- 🥈 **2nd place**, OXYjeunes National Hackathon 2025
+- 🎤 **IT Team Leader**, GDG Médéa · DevFest Médéa (1,000+ attendees)
+- 🚀 **Founder**, TechVerse Club · workshops, hackathons & mentoring bootcamps
+
+---
+
+<div align="center">
+
+### 🤝 Let's build something together
+
+Hiring for **Frontend, Full-Stack or React Native** roles? I'd love to talk.
+
+**📧 [akramsaidseghir26@gmail.com](mailto:akramsaidseghir26@gmail.com) · 🌐 [akram-saidseghir.com](https://akram-saidseghir.com)**
+
+<img src="https://komarev.com/ghpvc/?username=saidseghirakram&color=2F81F7&style=flat-square&label=Profile+views" />
+
+</div>
