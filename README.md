@@ -146,17 +146,6 @@ Animated, fast portfolio built with Next.js, Tailwind and Framer Motion. Live at
 
 ---
 
-## 📊 GitHub activity
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=saidseghirakram&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saidseghirakram&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
-<br/>
-<img src="https://streak-stats.demolab.com?user=saidseghirakram&theme=github-dark-blue&hide_border=true" />
-</div>
-
----
-
 ## 🏅 Highlights
 
 - 🥇 **Major of Promotion**, Master's in Systems Engineering & Web Technologies (2025)
